@@ -9,7 +9,7 @@
 // ---------------------------------------------------------------------------
 // "/" uses Netlify Forms (urlencoded POST). For a local file or a non-Netlify host,
 // this stays empty and the mailto fallback is used. Set a Formspree URL to override.
-const FALLBACK_EMAIL = "hello@riverregiondroneworks.com"; // PLACEHOLDER: replace with the real address
+const FALLBACK_EMAIL = "cph334@icloud.com";
 function formEndpoint() {
   if (typeof location === "undefined") return "";
   const host = location.hostname;
