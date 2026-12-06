@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>River Region Drone Works | RTK Drone Mapping, Construction Monitoring &amp; Roof Inspections in Montgomery, AL</title>
+<meta name="description" content="Accurate aerial data for the River Region: construction progress monitoring, RTK site mapping and stockpile volumes, and commercial roof &amp; storm-damage inspections in Montgomery, Prattville, Pike Road, Wetumpka and Millbrook, Alabama.">
+<meta property="og:title" content="River Region Drone Works">
+<meta property="og:description" content="Construction monitoring, RTK site mapping and volumetrics, and roof inspections across Alabama's River Region.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0B1F33">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+
+<!--
+  =====================================================================
+  OWNER CHECKLIST: READ BEFORE LAUNCH
+  =====================================================================
+  1. PLACEHOLDER CONTACT INFO. Search this file for "PLACEHOLDER":
+       phone  (334) 555-0100            -> your real business number
+       email  hello@riverregiondroneworks.com -> your real business email
+       The 555-01xx range is reserved for fiction; it will never reach you.
+  2. CREDENTIAL CLAIMS. The site says you are FAA Part 107 certified,
+     insured, and able to obtain airspace authorization. Those are CLAIMS
+     THE OWNER MUST MAKE TRUE before launch (search "CLAIM"):
+       - Pass the FAA Part 107 knowledge test and hold the Remote Pilot Certificate.
+       - Register the aircraft with the FAA (Remote ID compliant).
+       - Bind commercial drone liability insurance (confirm limits you advertise).
+       - Be set up for LAANC / FAA DroneZone airspace authorizations.
+     If any is not yet true, remove or reword that line.
+  3. PRICING. Only two "starting at" figures appear (monitoring from ~$475/mo
+     per site, commercial roof from ~$400). They come from market research on
+     typical US rates, not from your costs. Confirm or delete them.
+  4. NEVER ADVERTISE THERMAL. The Matrice 4D has no thermal camera (that is the 4TD).
+  5. "SURVEY SUPPORT" ONLY. Do not describe any service as a boundary,
+     ALTA, or legal survey. Those need a licensed Alabama land surveyor.
+  6. Remove the #launch-banner element below when everything above is done.
+  7. Wire up the quote form: see the comment above the <form> and script.js.
+  =====================================================================
+-->
+</head>
+<body>
+
+<!-- PREVIEW BANNER: delete this whole div before launch -->
+<div id="launch-banner" role="note">
+  Preview build: phone, email and credential claims are <strong>placeholders</strong> until the owner confirms them.
+</div>
+
+<header class="site-header" id="top">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top" aria-label="River Region Drone Works, home">
+      <img src="assets/logo-mark.svg" width="44" height="44" alt="">
+      <span class="brand-text"><span>RIVER REGION</span><span class="accent">DRONE WORKS</span></span>
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+    <nav id="nav" class="nav" aria-label="Primary">
+      <a href="#services">Services</a>
+      <a href="#process">How it works</a>
+      <a href="#technology">Technology</a>
+      <a href="#area">Service area</a>
+      <a href="#faq">FAQ</a>
+      <a class="btn btn-sm btn-primary" href="#quote">Request a quote</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="wrap hero-inner">
+    <div class="hero-copy">
+      <p class="eyebrow">Montgomery · Prattville · Pike Road · Wetumpka · Millbrook</p>
+      <h1>Accurate aerial data for the people who build, measure and maintain the River Region.</h1>
+      <p class="lead">RTK-positioned drone mapping, construction progress monitoring and commercial roof inspections. Dated, measurable deliverables you can drop into a draw package, a design model or an insurance file.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#quote">Request a quote</a>
+        <a class="btn btn-ghost" href="#services">See our services</a>
+      </div>
+      <ul class="trust">
+        <!-- CLAIM: owner must hold a current FAA Part 107 Remote Pilot Certificate before launch -->
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l8 3v6c0 5-3.4 9.4-8 11-4.6-1.6-8-6-8-11V5l8-3z"/><path d="M8.5 12l2.5 2.5L16 9.5"/></svg>FAA Part 107 certified</li>
+        <!-- CLAIM: owner must carry commercial drone liability insurance before launch -->
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l8 3v6c0 5-3.4 9.4-8 11-4.6-1.6-8-6-8-11V5l8-3z"/><path d="M8.5 12l2.5 2.5L16 9.5"/></svg>Fully insured</li>
+        <!-- CLAIM: owner must be able to obtain LAANC / FAA airspace authorizations before launch -->
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l8 3v6c0 5-3.4 9.4-8 11-4.6-1.6-8-6-8-11V5l8-3z"/><path d="M8.5 12l2.5 2.5L16 9.5"/></svg>Airspace-authorized flights</li>
+      </ul>
+    </div>
+
+    <div class="hero-art" aria-hidden="true">
+      <svg viewBox="0 0 520 460" class="map-art">
+        <defs>
+          <pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#1F3D5A" stroke-width="1"/></pattern>
+          <clipPath id="frame"><rect x="0" y="0" width="520" height="460" rx="22"/></clipPath>
+        </defs>
+        <g clip-path="url(#frame)">
+          <rect width="520" height="460" fill="#0F2A44"/>
+          <rect width="520" height="460" fill="url(#g)"/>
+          <!-- contours -->
+          <g fill="none" stroke="#2C5679" stroke-width="1.5">
+            <ellipse cx="330" cy="250" rx="190" ry="120" transform="rotate(-14 330 250)"/>
+            <ellipse cx="330" cy="250" rx="150" ry="92" transform="rotate(-14 330 250)"/>
+            <ellipse cx="330" cy="250" rx="110" ry="66" transform="rotate(-14 330 250)"/>
+            <ellipse cx="330" cy="250" rx="70" ry="40" transform="rotate(-14 330 250)"/>
+          </g>
+          <!-- river -->
+          <path d="M-10 90 C90 120 140 60 230 100 S400 190 530 150" fill="none" stroke="#2F6F9B" stroke-width="16" stroke-linecap="round" opacity=".55"/>
+          <!-- site boundary -->
+          <polygon points="150,170 400,140 440,330 190,370" fill="#FF6A13" fill-opacity=".07" stroke="#FFFFFF" stroke-opacity=".75" stroke-width="2" stroke-dasharray="8 6"/>
+          <!-- flight path -->
+          <path d="M170 196 L420 166 M424 192 L176 224 M180 252 L428 218 M432 244 L184 280 M188 308 L436 270 M440 296 L192 336" fill="none" stroke="#FF6A13" stroke-width="2.5" stroke-linecap="round" opacity=".9"/>
+          <!-- stockpiles -->
+          <g fill="#C7D3DE" fill-opacity=".85"><path d="M262 238 l20 -22 l22 22z"/><path d="M318 292 l16 -17 l18 17z"/></g>
+          <!-- corner control points -->
+          <g fill="#0B1F33" stroke="#FF6A13" stroke-width="3"><circle cx="150" cy="170" r="7"/><circle cx="400" cy="140" r="7"/><circle cx="440" cy="330" r="7"/><circle cx="190" cy="370" r="7"/></g>
+          <!-- crosshair -->
+          <g stroke="#FF6A13" stroke-width="3" fill="none" stroke-linecap="round">
+            <circle cx="300" cy="250" r="42"/>
+            <path d="M300 186v30M300 284v30M236 250h30M334 250h30"/>
+          </g>
+          <circle cx="300" cy="250" r="6" fill="#FF6A13"/>
+        </g>
+        <!-- labels -->
+        <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700">
+          <rect x="22" y="22" width="108" height="28" rx="6" fill="#0B1F33" stroke="#FF6A13"/>
+          <text x="34" y="41" fill="#FF6A13">● RTK FIX</text>
+          <rect x="22" y="412" width="236" height="28" rx="6" fill="#0B1F33" stroke="#3B536B"/>
+          <text x="34" y="431" fill="#E6EDF3">ORTHO · DSM · 3D · VOLUMES</text>
+          <rect x="378" y="22" width="120" height="28" rx="6" fill="#0B1F33" stroke="#3B536B"/>
+          <text x="390" y="41" fill="#E6EDF3">SITE 01 · N↑</text>
+        </g>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- ============ STATS STRIP ============ -->
+<section class="strip" aria-label="Highlights">
+  <div class="wrap strip-inner">
+    <div><strong>3</strong><span>service lines, one aircraft, one standard of data</span></div>
+    <div><strong>RTK</strong><span>centimeter-level positioning on every flight</span></div>
+    <div><strong>20 MP</strong><span>mechanical-shutter mapping camera</span></div>
+    <div><strong>5</strong><span>River Region cities served</span></div>
+  </div>
+</section>
+
+<!-- ============ SERVICES ============ -->
+<section class="section" id="services">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow dark">What we do</p>
+      <h2>Three services. One reliable source of aerial truth.</h2>
+      <p class="sub">Whether you need a repeating record of a job site, measurements you can design from, or documentation of a roof, you get organized, dated deliverables and not a folder of loose photos.</p>
+    </div>
+
+    <div class="cards">
+      <!-- Service 1 -->
+      <article class="card" id="monitoring">
+        <div class="card-icon"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="28" width="10" height="14"/><rect x="19" y="18" width="10" height="24"/><rect x="32" y="6" width="10" height="36"/><path d="M4 44h40"/></svg></div>
+        <h3>Construction Progress Monitoring</h3>
+        <p>Repeatable flights on a fixed schedule so owners, lenders and project managers can see exactly what changed since the last visit.</p>
+        <h4>What you receive</h4>
+        <ul class="ticks">
+          <li>Dated, georeferenced site maps (orthomosaics) for each visit</li>
+          <li>Fixed-angle progress photos from the same vantage points every time</li>
+          <li>Side-by-side timeline comparisons in an online gallery</li>
+          <li>Monthly progress report formatted for draw packages and owner meetings</li>
+          <li>Weekly, bi-weekly or monthly retainers per site</li>
+        </ul>
+        <!-- PRICING: ~$475/mo per site from market research (AeroPolk / SION rate guides). Owner confirms or removes. -->
+        <p class="price">Retainers starting at ~$475/mo per site</p>
+        <a class="link-arrow" href="#quote" data-service="Construction progress monitoring">Request a monitoring quote →</a>
+      </article>
+
+      <!-- Service 2 -->
+      <article class="card" id="mapping">
+        <div class="card-icon"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M4 12l13-6 14 6 13-6v30l-13 6-14-6-13 6z"/><path d="M17 6v30M31 12v30"/></svg></div>
+        <h3>RTK Site Mapping &amp; Volumetrics</h3>
+        <p>Survey-support data for engineers, developers, quarries and earthwork contractors, including stockpile and cut/fill volumes.</p>
+        <h4>What you receive</h4>
+        <ul class="ticks">
+          <li>High-resolution orthomosaic maps and elevation models (DSM)</li>
+          <li>Contours, 3D models and point clouds</li>
+          <li>Stockpile inventory and cut/fill volume reports</li>
+          <li>Standard formats: GeoTIFF, LAS/LAZ, DXF, PDF, KML</li>
+          <li>Ground control checkpoints when your project needs a stated accuracy</li>
+        </ul>
+        <p class="note">Survey support, not a legal survey. Boundary, ALTA and sealed surveys come from a licensed Alabama land surveyor, and we gladly work alongside yours.</p>
+        <a class="link-arrow" href="#quote" data-service="RTK site mapping & volumetrics">Request a mapping quote →</a>
+      </article>
+
+      <!-- Service 3 -->
+      <article class="card" id="inspections">
+        <div class="card-icon"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M4 24L24 6l20 18"/><path d="M10 22v20h28V22"/><circle cx="31" cy="31" r="6"/><path d="M36 36l6 6"/></svg></div>
+        <h3>Roof &amp; Property Inspections</h3>
+        <p>Close-up visual inspections of commercial roofs, facades and structures, plus fast storm-damage documentation, without putting anyone on a ladder.</p>
+        <h4>What you receive</h4>
+        <ul class="ticks">
+          <li>Tagged, geolocated, time-stamped photo report</li>
+          <li>Detail shots of flashing, seams, penetrations, drains and ponding</li>
+          <li>Full-roof overview map to locate every finding</li>
+          <li>Storm-damage documentation organized for adjusters and roofers</li>
+          <li>Typically delivered within a few business days <!-- CLAIM: confirm your real turnaround --></li>
+        </ul>
+        <!-- PRICING: commercial roof from ~$400 per market research. Owner confirms or removes. -->
+        <p class="price">Commercial roof inspections from ~$400</p>
+        <a class="link-arrow" href="#quote" data-service="Roof & property inspection">Request an inspection quote →</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ HOW IT WORKS ============ -->
+<section class="section dark" id="process">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">How it works</p>
+      <h2>From first call to finished deliverable in four steps.</h2>
+    </div>
+    <ol class="steps">
+      <li>
+        <span class="step-num">01</span>
+        <h3>Tell us about the site</h3>
+        <p>Send the address, a boundary or a marked-up map, and what the data is for. We reply with scope, price and a date.</p>
+      </li>
+      <li>
+        <span class="step-num">02</span>
+        <h3>We plan &amp; clear the airspace</h3>
+        <p>We build the flight plan, check airspace and request any authorization needed. Parts of the River Region sit under controlled airspace, so this step matters.</p>
+      </li>
+      <li>
+        <span class="step-num">03</span>
+        <h3>We fly &amp; capture</h3>
+        <p>Automated RTK mapping missions, plus manual close-ups where detail counts. Site-safety rules and your contact's requirements always come first.</p>
+      </li>
+      <li>
+        <span class="step-num">04</span>
+        <h3>You get usable data</h3>
+        <p>Processed maps, models, measurements and reports are delivered through a private link, ready for your team, lender or insurer.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============ TECHNOLOGY ============ -->
+<section class="section" id="technology">
+  <div class="wrap two-col">
+    <div>
+      <p class="eyebrow dark">Why the aircraft matters</p>
+      <h2>Built for measurable results. The DJI Matrice 4D with RTK.</h2>
+      <p class="sub left">Pretty pictures are easy. Data you can measure from is harder. Our enterprise mapping aircraft is chosen for accuracy, repeatability and reach.</p>
+      <p class="note-inline">Accuracy depends on site conditions, ground control and workflow. We tell you what to expect before we fly.</p>
+    </div>
+    <ul class="features">
+      <li>
+        <h3>RTK positioning</h3>
+        <p>Real-time kinematic corrections tag every photo with centimeter-level position, so maps line up visit after visit and need far fewer ground targets.</p>
+      </li>
+      <li>
+        <h3>20 MP mechanical-shutter wide camera</h3>
+        <p>A large 4/3-inch sensor with a mechanical shutter avoids the distortion that moving drones create with electronic shutters, which keeps measurements clean.</p>
+      </li>
+      <li>
+        <h3>Zoom cameras and laser rangefinder</h3>
+        <p>48 MP medium-tele and tele zoom lenses capture roof and facade detail from a safe standoff distance, while the laser rangefinder measures distance to what we are inspecting.</p>
+      </li>
+      <li>
+        <h3>Long endurance, fast coverage</h3>
+        <p>Flights approaching 50 minutes (weather permitting) mean more acres or more roofs per battery, with less downtime on your site.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ INDUSTRIES ============ -->
+<section class="section alt" id="industries">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow dark">Who we work with</p>
+      <h2>Industries served</h2>
+    </div>
+    <ul class="chips">
+      <li>General contractors</li>
+      <li>Developers &amp; owners' reps</li>
+      <li>Civil engineers</li>
+      <li>Licensed land surveyors</li>
+      <li>Quarries &amp; aggregate yards</li>
+      <li>Asphalt &amp; concrete plants</li>
+      <li>Highway &amp; utility contractors</li>
+      <li>Roofing contractors</li>
+      <li>Property managers &amp; HOAs</li>
+      <li>Insurance adjusters</li>
+      <li>Lenders &amp; draw inspectors</li>
+      <li>Municipalities &amp; schools</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ SERVICE AREA ============ -->
+<section class="section" id="area">
+  <div class="wrap two-col center">
+    <div>
+      <p class="eyebrow dark">Service area</p>
+      <h2>Based in Montgomery. Flying the whole River Region.</h2>
+      <ul class="cities">
+        <li>Montgomery</li><li>Prattville</li><li>Pike Road</li><li>Wetumpka</li><li>Millbrook</li>
+      </ul>
+      <p class="sub left">We also travel across Autauga, Elmore and Montgomery counties and beyond for larger projects. Ask us about your site.</p>
+      <div class="callout">
+        <h3>Airspace is part of the job.</h3>
+        <p>Maxwell Air Force Base and Montgomery Regional (Dannelly Field) put large parts of Montgomery under restricted or controlled airspace. We check every site before quoting and handle FAA authorizations (LAANC where available) so you don't have to. <!-- CLAIM: owner must be able to obtain LAANC/FAA authorizations before keeping this sentence --></p>
+      </div>
+    </div>
+    <div class="area-art" aria-hidden="true">
+      <svg viewBox="0 0 440 400">
+        <defs><pattern id="g2" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#D5DDE5" stroke-width="1"/></pattern></defs>
+        <rect width="440" height="400" rx="20" fill="#F4F6F8"/>
+        <rect width="440" height="400" rx="20" fill="url(#g2)"/>
+        <path d="M-10 250 C80 220 150 270 230 230 S380 160 450 190" fill="none" stroke="#9CC3DE" stroke-width="14" stroke-linecap="round" opacity=".6"/>
+        <!-- restricted airspace schematic -->
+        <circle cx="250" cy="270" r="70" fill="#FF6A13" fill-opacity=".1" stroke="#FF6A13" stroke-dasharray="6 5" stroke-width="2"/>
+        <text x="250" y="355" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#B74500" font-weight="700">Restricted / controlled airspace</text>
+        <g font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" fill="#0B1F33">
+          <g><circle cx="110" cy="120" r="9" fill="#0B1F33"/><text x="126" y="125">Prattville</text></g>
+          <g><circle cx="250" cy="70" r="9" fill="#0B1F33"/><text x="266" y="75">Millbrook</text></g>
+          <g><circle cx="340" cy="120" r="9" fill="#0B1F33"/><text x="300" y="104">Wetumpka</text></g>
+          <g><circle cx="190" cy="215" r="14" fill="#FF6A13" stroke="#0B1F33" stroke-width="3"/><text x="212" y="220">Montgomery</text></g>
+          <g><circle cx="345" cy="260" r="9" fill="#0B1F33"/><text x="300" y="296">Pike Road</text></g>
+        </g>
+        <text x="16" y="386" font-family="Arial,sans-serif" font-size="11" fill="#5B6B7A">Schematic. Not to scale; not for navigation.</text>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="section alt" id="faq">
+  <div class="wrap narrow">
+    <div class="section-head">
+      <p class="eyebrow dark">FAQ</p>
+      <h2>Questions we hear most</h2>
+    </div>
+    <div class="faq">
+      <details>
+        <summary>Are you licensed and insured?</summary>
+        <!-- CLAIM: owner must hold Part 107, FAA registration/Remote ID, and liability insurance before launch. Add insurance limits only if true. -->
+        <p>Yes. Every flight is operated by an FAA Part 107 certificated remote pilot with a registered aircraft and commercial liability insurance. A certificate of insurance is available on request for your project's requirements.</p>
+      </details>
+      <details>
+        <summary>Is drone mapping a replacement for a land survey?</summary>
+        <p>No. Our RTK mapping is survey support: great for design, earthwork, volumes and progress tracking. Boundary, ALTA, topographic surveys that need a seal, and any legal description come from a licensed Alabama land surveyor. We work alongside surveyors and can supply data for their workflow.</p>
+      </details>
+      <details>
+        <summary>How accurate are the maps and volumes?</summary>
+        <p>RTK gives centimeter-level positioning, and when your project needs a documented accuracy we add ground control checkpoints and report the results. We'll recommend the right level of control for the job before we quote.</p>
+      </details>
+      <details>
+        <summary>Can you fly near Maxwell AFB or Dannelly Field?</summary>
+        <p>Sometimes. Some areas are fully restricted and others only need an FAA authorization. We check airspace before quoting. If a location can't be flown from the air, we'll tell you up front and suggest alternatives.</p>
+      </details>
+      <details>
+        <summary>What do I get after a flight?</summary>
+        <p>A private delivery link with processed maps, models, photos and a short written report, in the formats your team uses (PDF, GeoTIFF, DXF, LAS/LAZ, KML, JPG). Retainer clients also get an organized history of every visit.</p>
+      </details>
+      <details>
+        <summary>How do monitoring retainers work?</summary>
+        <p>We agree on a schedule (weekly, bi-weekly or monthly), fix the flight plan and photo points for your site, and bill a flat monthly rate. Weather days are rescheduled at no charge. <!-- CLAIM: confirm this is your actual policy --></p>
+      </details>
+      <details>
+        <summary>Do you offer thermal or infrared inspections?</summary>
+        <p>Not at this time. Our inspections are high-resolution visual documentation: close-up photos, zoom detail and overview maps.</p>
+      </details>
+      <details>
+        <summary>What happens if the weather is bad?</summary>
+        <p>We don't fly in unsafe conditions (rain, high wind, low ceilings). We reschedule at the first workable window, and for storm-damage work we typically fly as soon as it's safe after the weather clears.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ QUOTE FORM ============ -->
+<section class="section dark" id="quote">
+  <div class="wrap two-col form-wrap">
+    <div>
+      <p class="eyebrow">Get started</p>
+      <h2>Request a quote</h2>
+      <p class="sub left light">Tell us about your site and what you need. We usually respond within one business day. <!-- CLAIM: confirm your real response time --></p>
+      <ul class="contact-list">
+        <!-- PLACEHOLDER phone: replace (334) 555-0100 with the real business number -->
+        <li><span>Phone</span><a href="tel:+13345550100">(334) 555-0100</a> <em class="ph">placeholder</em></li>
+        <!-- PLACEHOLDER email: replace with the real business email -->
+        <li><span>Email</span><a href="mailto:hello@riverregiondroneworks.com">hello@riverregiondroneworks.com</a> <em class="ph">placeholder</em></li>
+        <li><span>Based in</span>Montgomery, Alabama</li>
+      </ul>
+    </div>
+
+    <!--
+      FORM WIRING (front-end only right now)
+      Option A, Formspree: create a form at formspree.io, then set FORM_ENDPOINT in script.js
+        to "https://formspree.io/f/XXXXXXXX". The script POSTs JSON and shows a thank-you.
+      Option B, Netlify Forms: deploy on Netlify; the data-netlify attribute and hidden
+        form-name field below are already in place. Remove the JS submit handler's
+        mailto fallback (or leave FORM_ENDPOINT = "/") and Netlify will capture entries.
+      Until one of these is set, submitting opens the visitor's email app with the
+      message pre-filled, so no inquiry is silently lost.
+    -->
+    <form id="quote-form" class="quote-form" name="quote" method="POST" data-netlify="true" netlify-honeypot="bot-field" novalidate>
+      <input type="hidden" name="form-name" value="quote">
+      <p class="hp"><label>Leave blank <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+      <div class="row">
+        <label>Name *<input name="name" type="text" required autocomplete="name"></label>
+        <label>Company<input name="company" type="text" autocomplete="organization"></label>
+      </div>
+      <div class="row">
+        <label>Email *<input name="email" type="email" required autocomplete="email"></label>
+        <label>Phone<input name="phone" type="tel" autocomplete="tel"></label>
+      </div>
+      <label>Service needed *
+        <select name="service" id="service-select" required>
+          <option value="">Choose a service…</option>
+          <option>Construction progress monitoring</option>
+          <option>RTK site mapping &amp; volumetrics</option>
+          <option>Roof &amp; property inspection</option>
+          <option>Storm-damage documentation</option>
+          <option>Not sure / a mix</option>
+        </select>
+      </label>
+      <div class="row">
+        <label>Site address or city *<input name="location" type="text" required placeholder="e.g., Pike Road, AL"></label>
+        <label>Timeline
+          <select name="timeline">
+            <option>Flexible</option>
+            <option>Within 2 weeks</option>
+            <option>ASAP / urgent</option>
+            <option>Ongoing / recurring</option>
+          </select>
+        </label>
+      </div>
+      <label>Project details
+        <textarea name="details" rows="4" placeholder="Approximate acreage or building size, what you need delivered, who it's for…"></textarea>
+      </label>
+      <button class="btn btn-primary btn-block" type="submit">Send request</button>
+      <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div>
+      <img src="assets/logo-light.svg" width="220" height="37" alt="River Region Drone Works">
+      <p>Aerial mapping, monitoring and inspection data for Alabama's River Region.</p>
+    </div>
+    <div>
+      <h4>Services</h4>
+      <ul>
+        <li><a href="#monitoring">Construction monitoring</a></li>
+        <li><a href="#mapping">Site mapping &amp; volumetrics</a></li>
+        <li><a href="#inspections">Roof &amp; property inspections</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="tel:+13345550100">(334) 555-0100</a> <em class="ph">placeholder</em></li>
+        <li><a href="mailto:hello@riverregiondroneworks.com">hello@riverregiondroneworks.com</a> <em class="ph">placeholder</em></li>
+        <li>Montgomery, AL</li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap legal">
+    <p>© <span id="year">2026</span> River Region Drone Works. All rights reserved. Drone mapping is provided as survey support and is not a substitute for a boundary or legal survey by a licensed Alabama land surveyor. Flights operated under FAA Part 107.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,4 @@
+# Static marketing site: no build step. Forms are detected from index.html
+# (the quote form has data-netlify="true" and netlify-honeypot="bot-field").
+[build]
+  publish = "."
